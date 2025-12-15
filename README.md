@@ -78,7 +78,7 @@ PokemonGame/
 ```bash
 # Cloner le dépôt
 git clone https://github.com/toinou181/zeldamonogame.git
-cd zeldamonogame/PokemonGame
+cd zeldamonogame
 
 # Restaurer les dépendances
 dotnet restore
@@ -87,8 +87,24 @@ dotnet restore
 dotnet build
 
 # Exécuter le jeu
+cd PokemonGame
 dotnet run
 ```
+
+### Tests
+Le projet inclut des tests pour valider la logique du jeu :
+```bash
+# Exécuter les tests
+cd PokemonGameTests
+dotnet run
+```
+
+Les tests couvrent :
+- Création de Pokémon
+- Système de combat et calcul de dégâts
+- Efficacité des types
+- Système de joueur et gestion de l'équipe
+- Base de données de Pokémon
 
 ## Technologies Utilisées
 
