@@ -1,0 +1,25 @@
+## MonoGame Project Files
+/bin/
+/obj/
+*.suo
+*.csproj.user
+*.sln.docstates
+.vs/
+/.vscode/
+
+## Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+packages/
+.nuget/
+
+## Visual Studio cache
+.vscode/
+*.sln.iml
+
+## MonoGame Content Builder
+obj/
+bin/
+.content/

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XnaContent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.microsoft.com/xna/2009/07/content">
+  <Asset Type="Microsoft.Xna.Framework.Content.SpriteFontContent">
+    <Spacing>0</Spacing>
+    <UseKerning>true</UseKerning>
+    <LineSpacing>0</LineSpacing>
+    <DefaultCharacter>32</DefaultCharacter>
+    <CharacterRanges>
+      <CharacterRange>
+        <Start>32</Start>
+        <End>126</End>
+      </CharacterRange>
+      <CharacterRange>
+        <Start>160</Start>
+        <End>255</End>
+      </CharacterRange>
+    </CharacterRanges>
+  </Asset>
+</XnaContent>
