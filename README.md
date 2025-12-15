@@ -80,6 +80,8 @@ PokemonGame/
 git clone https://github.com/toinou181/zeldamonogame.git
 cd zeldamonogame
 
+# Note: Le nom du dépôt est "zeldamonogame" mais contient un jeu Pokémon
+
 # Restaurer les dépendances
 dotnet restore
 

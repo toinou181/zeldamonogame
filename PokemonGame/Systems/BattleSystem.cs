@@ -17,8 +17,11 @@ public class BattleSystem
         
         // Simple damage calculation
         float typeEffectiveness = GetTypeEffectiveness(move.Type, defender.Type);
-        float attackStat = move.MoveType == MoveType.Physical ? attacker.Attack : attacker.Attack;
-        float defenseStat = move.MoveType == MoveType.Physical ? defender.Defense : defender.Defense;
+        float attackStat = move.MoveType == MoveType.Physical ? attacker.Attack : attacker.Attack;  // Special attack would use different stat
+        float defenseStat = move.MoveType == MoveType.Physical ? defender.Defense : defender.Defense;  // Special defense would use different stat
+        
+        // Note: In a full implementation, Pokemon would have separate Special Attack and Special Defense stats
+        // For this simplified version, we use the same Attack/Defense for both physical and special moves
         
         float damage = ((2 * attacker.Level / 5 + 2) * move.Power * (attackStat / defenseStat) / 50 + 2);
         damage *= typeEffectiveness;

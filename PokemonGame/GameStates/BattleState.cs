@@ -188,15 +188,19 @@ public class BattleState : GameState
                     AddLogMessage("All your Pokemon fainted!");
                     _phase = BattlePhase.Defeat;
                     AddLogMessage("Press SPACE to continue");
+                    _messageTimer = 1.0f;
+                    return;
                 }
                 else
                 {
-                    AddLogMessage("Battle continues with remaining Pokemon...");
-                    _phase = BattlePhase.Victory; // Simplified: treat as victory for now
+                    // In a full implementation, this would switch to the next available Pokemon
+                    // For now, we end the battle when the active Pokemon faints
+                    AddLogMessage("You fled from battle!");
+                    _phase = BattlePhase.Defeat;
                     AddLogMessage("Press SPACE to continue");
+                    _messageTimer = 1.0f;
+                    return;
                 }
-                _messageTimer = 1.0f;
-                return;
             }
         }
         else
